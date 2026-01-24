@@ -42,8 +42,8 @@ dependencies = [
     "torchaudio>=2.0.0",
     
     # Text processing
-    "num-to-words",
-    "indic-transliteration>=2.3.0",
+    # "num-to-words",
+    # "indic-transliteration>=2.3.0",
     
     # Server
     "litserve>=0.2.0",

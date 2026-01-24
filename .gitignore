@@ -11,8 +11,13 @@ wheels/
 
 
 #folders
+data/
 Orpheus_TTS/
 datasets/
 models/
-tokenizer/
+tokenizers/
 inference/
+processed_dataset/
+processed_clone_dataset/
+processed_clone_dataset_mini/
+output/

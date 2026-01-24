@@ -54,7 +54,7 @@ class Configs:
     # Model and data
     # model_name = "models/orpheus_multilingual_extended_merged"
     # tokenizer_path = "/teamspace/studios/this_studio/tokenizers/orpheus_hybrid_tokenizer"
-    model_name = "canopylabs/orpheus-3b-0.1-ft"
+    model_name = "somyalab/Somya-IndicTTS"
     tokenizer_path = "tokenizers/orpheus_hybrid_tokenizer"
     dataset_path = "/teamspace/studios/this_studio/processed_dataset_english"
     output_dir = "/teamspace/studios/this_studio/models/orpheus_english"

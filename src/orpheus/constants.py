@@ -192,7 +192,7 @@ SPEAKERS_BY_LANGUAGE = {
 # DEFAULT CONFIGURATION VALUES
 # =============================================================================
 
-DEFAULT_MODEL_PATH = "models/orpheus_multilingual"
+DEFAULT_MODEL_PATH = "somyalab/Somya-IndicTTS"
 DEFAULT_TEMPERATURE = 0.7
 DEFAULT_TOP_P = 0.95
 DEFAULT_TOP_K = 50
